@@ -97,6 +97,7 @@ sequenceDiagram
 
 - Windows 10 ou 11 (ou Windows Server 2012 ou mais novo). O .NET Framework já vem instalado, **não precisa instalar .NET nem C++**.
 - Para usar pela **internet**, é necessário Windows 8 ou mais novo (usa WebSocket) e um servidor intermediário (veja [Servidor intermediário próprio](#servidor-intermediário-próprio)).
+O aplicativo usa o meu servidor como padrão. Caso não tenha um servidor não é necessario configurar o servidor no aplicativo.
 
 ### Baixar
 
@@ -119,7 +120,7 @@ Baixe o `AcessoRemoto.exe` na aba **Releases** deste repositório e coloque em q
 3. No outro PC, digite o **ID no mesmo campo onde iria o IP**, mais a senha, e clique em **Conectar**.
 4. No PC acessado, clique em **Sim**.
 
-O programa decide sozinho: se o texto digitado tiver **9 números**, é um ID de sala e a conexão vai pelo servidor; se for um endereço (como `192.168.0.10`), a conexão é direta pela rede local.
+O programa decide sozinho: se o texto digitado tiver **9 números**, é um ID de sala e a conexão vai pelo servidor; se for um endereço (como `192.168.0.xxx`), a conexão é direta pela rede local.
 
 > O `.exe` publicado já vem configurado com um servidor padrão mantido pelo autor, **sem garantia de disponibilidade**. Você pode usar o seu próprio servidor com o botão **Servidor**.
 
@@ -406,4 +407,4 @@ Use este programa **somente em computadores seus ou com a permissão de quem os 
 
 O software é fornecido **"como está"**, sem garantias de qualquer tipo. Os autores não se responsabilizam por danos decorrentes do uso.
 
-Licença: **MIT** (adicione o arquivo `LICENSE` ao repositório).
+Licença: **MIT**
